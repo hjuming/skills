@@ -5,7 +5,9 @@
 
 set -e
 
-SKILL_DIR="/Users/MING/Sites/skills/skills/humanizer-zh-tw"
+# 以腳本自身所在目錄為準。原本硬編了一個舊作者的家目錄絕對路徑，在任何現行
+# 環境都不存在，那支腳本是壞的；改成自我定位後在任何 clone 位置都能用。
+SKILL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TARGET_PROJECT="$1"
 
 if [ -z "$TARGET_PROJECT" ]; then

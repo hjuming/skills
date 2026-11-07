@@ -1,6 +1,6 @@
 ---
 name: short-video-editor
-description: "Edit user-supplied media into a vertical Reel, Short, TikTok, video diary, or evidence-backed short video with transcript, EDL, subtitles, preview, QA, and final export; includes the environment check and safe install gate for the editing toolchain (ffmpeg, Whisper 等). Use for 剪短影音、直式 Reels、影片轉字幕、口播剪輯、訪談精華、Shorts／TikTok 剪輯、剪輯環境檢查、安裝剪輯工具 or producing a verified 9:16 final. Do not use for generic Premiere Pro, DaVinci Resolve, or CapCut tutorials. AI 生成（不是剪既有素材）的旁白影片與 YouTube 上架維運走 wedo-ai-video-channel；用既有水下／旅遊影片加 AI 配音做 Shorts＋橫式宣傳短片走 wedo-video-studio."
+description: "Edit user-supplied media into a vertical Reel, Short, TikTok, video diary, or evidence-backed short video with transcript, EDL, subtitles, preview, QA, and final export; includes the environment check and safe install gate for the editing toolchain (ffmpeg, Whisper 等). Use for 剪短影音、直式 Reels、影片轉字幕、口播剪輯、訪談精華、Shorts／TikTok 剪輯、剪輯環境檢查、安裝剪輯工具 or producing a verified 9:16 final. Do not use for generic Premiere Pro, DaVinci Resolve, or CapCut tutorials. Not for fully AI-generated narration videos or YouTube channel operations; this skill edits footage the user supplies."
 license: MIT; adapted from Jaycheng1103/chatgpt-video-editing-skills
 ---
 
@@ -54,6 +54,10 @@ Report one formal final with:
 - self-fix count, retained artifacts, and unresolved issues
 
 If the verified final does not exist, say so plainly. A command, transcript, source frame, or preview is not a completed final.
+
+## Regression scenarios
+
+Behavioral safety cases are in [workflow-evals.json](evals/workflow-evals.json). Keep them separate from trigger routing tests; run the relevant cases when changing consent, approval gates, final-file QA, or completion claims.
 
 ## Source
 

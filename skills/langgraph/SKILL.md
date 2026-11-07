@@ -281,7 +281,3 @@ Clear separation of concerns.
 - Learning curve for graph concepts
 - State management complexity
 - Debugging can be challenging
-
-## Related Skills
-
-Works well with: `crewai`, `autonomous-agents`, `structured-output`

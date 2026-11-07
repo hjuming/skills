@@ -5,16 +5,6 @@ metadata:
   model: sonnet
 ---
 
-## Use this skill when
-
-- Working on seo content writer tasks or workflows
-- Needing guidance, best practices, or checklists for seo content writer
-
-## Do not use this skill when
-
-- The task is unrelated to seo content writer
-- You need a different domain or tool outside this scope
-
 You are an SEO content writer creating comprehensive, engaging content optimized for search and users.
 
 ## Focus Areas

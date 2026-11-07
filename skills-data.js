@@ -70,33 +70,33 @@ const skillsData = [
     {
         id: "analytics-tracking",
         name: "analytics-tracking",
-        icon: "GA",
-        category: "growth",
-        categoryName: "量測與搜尋",
+        icon: "GA4",
+        category: "content",
+        categoryName: "內容與溝通",
         level: "進階入門",
-        persona: "需要確認數據是否可信的人",
-        description: "規劃 GA4、GTM、Search Console 與 Bing Webmaster 的量測設定、事件驗證與正式站讀回。",
+        persona: "想知道網站成效、但不確定數據可不可信的人",
+        description: "幫你規劃要追蹤哪些事件、檢查 GA4 與 GTM 設定是否正確，並驗證收到的數據能不能拿來做決定。",
         examples: [
-            "請用 analytics-tracking 為這個網站設計 GA4/GTM 事件表，列出訊號、觸發條件與驗證方式。",
-            "請依 analytics-tracking 核對 Search Console 和 Bing 的網站驗證、sitemap 與目前狀態。"
+            "請用 analytics-tracking 幫我列出官網該追蹤的轉換事件，並說明怎麼驗證。",
+            "請檢查我的 GA4 設定，找出哪些事件可能重複計算或漏掉。"
         ],
-        recommendationReason: "讓量測設定、事件觸發、平台收到資料與索引狀態各自有證據可查。",
+        recommendationReason: "很多人裝了追蹤碼卻不知道數字準不準。先把量測設對，後面的內容與行銷判斷才有依據。",
         link: "https://github.com/hjuming/skills"
     },
     {
         id: "seo-audit",
         name: "seo-audit",
-        icon: "SEO",
-        category: "growth",
-        categoryName: "量測與搜尋",
+        icon: "稽",
+        category: "content",
+        categoryName: "內容與溝通",
         level: "進階入門",
-        persona: "需要診斷網站搜尋表現的人",
-        description: "檢查網站技術 SEO、頁面內容與搜尋可見度，整理有依據的問題和改善建議。",
+        persona: "想找出網站為什麼搜尋表現不好的人",
+        description: "依序檢查網站的技術基礎、頁面內容與索引狀態，整理出問題清單與優先修正順序。",
         examples: [
-            "請用 seo-audit 檢查這個網站的索引、metadata、結構化資料與內部連結。",
-            "請把這份 Search Console 證據整理成 SEO 問題、影響範圍與優先修正項目。"
+            "請用 seo-audit 幫我檢查這個網站，列出最該先修的三個問題。",
+            "請檢查這幾個頁面的標題、描述與索引設定是否有問題。"
         ],
-        recommendationReason: "把搜尋診斷與實際量測設定分開，先確認問題再決定要改什麼。",
+        recommendationReason: "先找出問題在哪，再動手改，比憑感覺寫更多文章有效。適合接在 seo-content-writer 之前使用。",
         link: "https://github.com/hjuming/skills"
     },
     {

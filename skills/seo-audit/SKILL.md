@@ -1,6 +1,6 @@
 ---
 name: seo-audit
-description: When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup.
+description: When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo.
 ---
 
 # SEO Audit
@@ -42,8 +42,6 @@ Before auditing, understand:
 ## Related Skills
 
 - **programmatic-seo**: For building SEO pages at scale
-- **schema-markup**: For implementing structured data
-- **page-cro**: For optimizing pages for conversion (not just ranking)
 - **analytics-tracking**: For measuring SEO performance
 
 GA4/GTM property or container creation, event instrumentation, Search Console/Bing ownership, and sitemap submission belong to analytics-tracking and its references/property-container-gsc-bing-runbook.md. seo-audit owns diagnosis and recommendations; it does not silently authorize property, DNS, privacy, analytics, or indexing changes.

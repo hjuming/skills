@@ -105,7 +105,6 @@ Fewer accurate events > many unreliable ones.
 
 ## Related Skills
 
-* **page-cro** – Uses this data for optimization
 * **seo-audit** – Organic performance analysis
 * **programmatic-seo** – Scale requires reliable signals
 

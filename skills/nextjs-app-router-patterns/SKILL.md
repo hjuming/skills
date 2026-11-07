@@ -16,11 +16,6 @@ Comprehensive patterns for Next.js 14+ App Router architecture, Server Component
 - Optimizing data fetching and caching
 - Building full-stack features with Server Actions
 
-## Do not use this skill when
-
-- The task is unrelated to next.js app router patterns
-- You need a different domain or tool outside this scope
-
 ## Resources
 
 - `resources/implementation-playbook.md` for detailed patterns and examples.
