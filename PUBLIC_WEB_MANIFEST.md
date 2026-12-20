@@ -45,7 +45,9 @@ Public assets:
 - `assets/og-skills-wedo-1200x630.png`
 - `assets/leo-49-logo.png`
 - `assets/leo-49-point.png`
+- `assets/leo-49-point.webp`
 - `assets/leo-49-wave.png`
+- `assets/leo-49-wave.webp`
 - `assets/leo-49-hero.png`
 - `favicon_io/favicon.ico`
 - `favicon_io/favicon-32x32.png`
@@ -78,7 +80,9 @@ allow-file .gitignore
 allow-file assets/og-skills-wedo-1200x630.png
 allow-file assets/leo-49-logo.png
 allow-file assets/leo-49-point.png
+allow-file assets/leo-49-point.webp
 allow-file assets/leo-49-wave.png
+allow-file assets/leo-49-wave.webp
 allow-file assets/leo-49-hero.png
 allow-file favicon_io/favicon.ico
 allow-file favicon_io/favicon-32x32.png

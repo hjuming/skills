@@ -1,8 +1,8 @@
 // Service Worker - Skills WEDO
-// Version: 4.6.0
+// Version: 4.7.0
 
-const CACHE_NAME = 'skills-cache-v4.6';
-const RUNTIME_CACHE = 'skills-runtime-v4.6';
+const CACHE_NAME = 'skills-cache-v4.7';
+const RUNTIME_CACHE = 'skills-runtime-v4.7';
 
 // 需要快取的靜態資源
 const STATIC_ASSETS = [
@@ -14,8 +14,6 @@ const STATIC_ASSETS = [
   '/llms.txt',
   '/assets/og-skills-wedo-1200x630.png',
   '/assets/leo-49-hero.png',
-  '/assets/leo-49-point.png',
-  '/assets/leo-49-wave.png',
   '/assets/leo-49-logo.png',
   '/favicon_io/favicon.ico',
   '/favicon_io/favicon-32x32.png',
@@ -30,7 +28,7 @@ const STATIC_ASSETS = [
 
 // 安裝事件 - 預快取靜態資源
 self.addEventListener('install', event => {
-  console.log('[SW] Installing Service Worker v4.6...');
+  console.log('[SW] Installing Service Worker v4.7...');
 
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -44,7 +42,7 @@ self.addEventListener('install', event => {
 
 // 啟用事件 - 清理舊快取
 self.addEventListener('activate', event => {
-  console.log('[SW] Activating Service Worker v4.6...');
+  console.log('[SW] Activating Service Worker v4.7...');
 
   event.waitUntil(
     caches.keys()
